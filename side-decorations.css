@@ -1,0 +1,317 @@
+/* ================================================
+   SIDE DECORATIONS - Like Reference Image
+   ================================================ */
+
+/* Side decoration containers */
+.side-decoration {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 200px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.left-decoration {
+    left: 0;
+}
+
+.right-decoration {
+    right: 0;
+}
+
+/* Hanging flowers/garlands */
+.hanging-flowers {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 300px;
+}
+
+.flower-strand {
+    position: absolute;
+    font-size: 2rem;
+    animation: sway 3s ease-in-out infinite;
+}
+
+.left-decoration .flower-strand.strand-1 {
+    left: 20px;
+    top: 10px;
+    animation-delay: 0s;
+}
+
+.left-decoration .flower-strand.strand-2 {
+    left: 60px;
+    top: 30px;
+    animation-delay: 0.5s;
+}
+
+.left-decoration .flower-strand.strand-3 {
+    left: 100px;
+    top: 20px;
+    animation-delay: 1s;
+}
+
+.right-decoration .flower-strand.strand-1 {
+    right: 20px;
+    top: 10px;
+    animation-delay: 0.3s;
+}
+
+.right-decoration .flower-strand.strand-2 {
+    right: 60px;
+    top: 30px;
+    animation-delay: 0.8s;
+}
+
+.right-decoration .flower-strand.strand-3 {
+    right: 100px;
+    top: 20px;
+    animation-delay: 1.3s;
+}
+
+@keyframes sway {
+
+    0%,
+    100% {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateX(10px) rotate(5deg);
+    }
+}
+
+/* Banana leaves */
+.banana-leaf {
+    position: absolute;
+    top: 50px;
+    font-size: 8rem;
+    opacity: 0.6;
+    transform: rotate(-15deg);
+}
+
+.left-decoration .banana-leaf {
+    left: -30px;
+}
+
+.right-decoration .banana-leaf {
+    right: -30px;
+    transform: rotate(15deg) scaleX(-1);
+}
+
+/* Couple illustrations */
+.couple-illustration {
+    position: absolute;
+    bottom: 100px;
+    width: 180px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.left-couple {
+    left: 10px;
+}
+
+.right-couple {
+    right: 10px;
+}
+
+.couple-icon {
+    font-size: 5rem;
+    filter: drop-shadow(0 4px 10px rgba(212, 165, 116, 0.4));
+    animation: float 4s ease-in-out infinite;
+}
+
+.right-couple .couple-icon {
+    animation-delay: 2s;
+}
+
+/* Couple images styling */
+.couple-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 15px rgba(212, 165, 116, 0.5));
+    animation: float 4s ease-in-out infinite;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 8px;
+    border: 2px solid var(--color-primary);
+}
+
+.right-couple .couple-image {
+    animation-delay: 2s;
+}
+
+/* Floating petals */
+.floating-petals {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.petal {
+    position: absolute;
+    font-size: 1.5rem;
+    opacity: 0.6;
+    animation: fall 10s linear infinite;
+}
+
+.petal:nth-child(1) {
+    left: 20%;
+    animation-delay: 0s;
+    animation-duration: 12s;
+}
+
+.petal:nth-child(2) {
+    left: 40%;
+    animation-delay: 2s;
+    animation-duration: 10s;
+}
+
+.petal:nth-child(3) {
+    left: 60%;
+    animation-delay: 4s;
+    animation-duration: 14s;
+}
+
+.petal:nth-child(4) {
+    left: 80%;
+    animation-delay: 6s;
+    animation-duration: 11s;
+}
+
+.petal:nth-child(5) {
+    left: 30%;
+    animation-delay: 8s;
+    animation-duration: 13s;
+}
+
+@keyframes fall {
+    0% {
+        top: -10%;
+        transform: translateX(0) rotate(0deg);
+    }
+
+    100% {
+        top: 110%;
+        transform: translateX(50px) rotate(360deg);
+    }
+}
+
+/* Adjust hero content to not overlap with decorations */
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .side-decoration {
+        width: 150px;
+    }
+
+    .hero-content {
+        padding: 2rem 1rem;
+    }
+
+    .couple-image {
+        width: 90px;
+        height: 90px;
+    }
+
+    .banana-leaf {
+        font-size: 6rem;
+    }
+
+    .couple-icon {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .side-decoration {
+        width: 80px;
+    }
+
+    .hero-content {
+        padding: 2rem 0.5rem;
+    }
+
+    .couple-image {
+        width: 70px;
+        height: 70px;
+    }
+
+    .couple-illustration {
+        bottom: 60px;
+    }
+
+    .banana-leaf {
+        font-size: 4rem;
+    }
+
+    .couple-icon {
+        font-size: 3rem;
+    }
+
+    .hanging-flowers {
+        height: 200px;
+    }
+
+    .flower-strand {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .side-decoration {
+        display: none;
+        /* Hide on very small screens */
+    }
+
+    .hero-content {
+        padding: 0 1rem;
+    }
+}
+
+/* Add decorative corner elements */
+.hero::before {
+    content: '✦';
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    color: var(--color-accent);
+    z-index: 4;
+    animation: sparkle 2s ease-in-out infinite;
+}
+
+/* Additional decorative elements for sections */
+section {
+    position: relative;
+}
+
+/* Add subtle floral borders to sections */
+.couple-details::before,
+.venue-section::before {
+    content: '🌸 ❋ 🌸';
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    opacity: 0.5;
+}

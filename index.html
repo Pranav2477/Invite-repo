@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="You are cordially invited to celebrate the wedding of Pranav Baskaran & Hemamalini Venkatesan on 15th June 2026.">
+  <meta property="og:title" content="Pranav & Hemamalini - Wedding Invite">
+  <meta property="og:description" content="Join us to celebrate our special day — 15th June 2026">
+  <meta property="og:type" content="website">
+  <title>Pranav &amp; Hemamalini - Wedding Invite</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Tangerine:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Petals container (global, always visible) -->
+  <div class="invitation-petals-container" id="petalsContainer"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ============================================
+       OPEN INVITATION LANDING PAGE
+       ============================================ -->
+  <div class="open-invitation-page active" id="openInvitationPage">
+    <div class="open-invitation-content">
+      <!-- Ganesha Icon -->
+      <div class="ganesha-image-wrapper">
+        <img src="images/ganesha.png" alt="Lord Ganesha" class="ganesha-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        <span style="display:none; font-size:5rem;">🕉️</span>
+      </div>
+
+      <p class="welcome-title">Please join us to celebrate our wedding</p>
+
+      <div class="couple-names-intro">
+        <span class="name-intro">Pranav</span>
+        <span class="ampersand-intro">&amp;</span>
+        <span class="name-intro">Hemamalini</span>
+      </div>
+
+      <button class="open-invitation-btn" id="openInvitationBtn">
+        <svg class="envelope-closed" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+        </svg>
+        <svg class="envelope-open" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+          <polyline points="22,6 12,13 2,6"></polyline>
+          <line x1="12" y1="13" x2="12" y2="20"></line>
+        </svg>
+        Open Invitation
+      </button>
+    </div>
+
+    <!-- Decorative side flowers -->
+    <div class="decorative-flowers left-flowers">
+      <img src="images/floral-left.png" alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="decorative-flowers right-flowers">
+      <img src="images/floral-right.png" alt="" onerror="this.style.display='none'">
+    </div>
+  </div>
+
+  <!-- ============================================
+       MAIN CONTENT (shown after opening invitation)
+       ============================================ -->
+  <div class="main-content" id="mainContent" style="display:none;">
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section class="hero-section" id="home">
+      <!-- Floral side decorations -->
+      <div class="floral-decoration-left">
+        <img src="images/floral-left.png" alt="" class="floral-img" onerror="this.style.display='none'">
+      </div>
+      <div class="floral-decoration-right">
+        <img src="images/floral-right.png" alt="" class="floral-img" onerror="this.style.display='none'">
+      </div>
+
+      <!-- Decorative couple illustrations on sides -->
+      <div class="decorative-couple-left">
+        <img src="images/couple-left.png" alt="" class="couple-decoration" onerror="this.style.display='none'">
+      </div>
+      <div class="decorative-couple-right">
+        <img src="images/couple-right.png" alt="" class="couple-decoration" onerror="this.style.display='none'">
+      </div>
+
+      <div class="hero-content">
+        <!-- Ganesha -->
+        <div class="hero-ganesha">
+          <img src="images/ganesha.png" alt="Lord Ganesha" class="hero-ganesha-img"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+          <span style="display:none; font-size:3rem;">🕉️</span>
+        </div>
+
+        <p class="hero-subtitle">Please join us to celebrate our wedding</p>
+
+        <h1 class="hero-title">
+          <span class="groom-name">Pranav</span>
+          <span class="ampersand">&amp;</span>
+          <span class="bride-name">Hemamalini</span>
+        </h1>
+
+        <div class="hero-wedding-details">
+          <div class="wedding-time">
+            Muhurtham:
+            <span class="wedding-time-range">9:30 – 11:00 AM</span>
+          </div>
+          <div class="wedding-date">15 June 2026</div>
+          <div class="wedding-venue">
+            <i class="fas fa-map-marker-alt"></i>
+            Shree Ganesh Kalyana Mandapam<br>
+            123 MG Road, Jayanagar, Bangalore 560041
+          </div>
+        </div>
+
+        <a href="#couple" class="scroll-down">
+          <i class="fas fa-chevron-down"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================================
+         COUPLE SECTION
+         ============================================ -->
+    <section class="couple-section" id="couple">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Groom &amp; Bride</h2>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="couple-container-vertical">
+          <!-- Groom Card -->
+          <div class="couple-card groom-card">
+            <div class="couple-image-wrapper" id="groomWrapper">
+              <img src="images/groom.jpg" alt="Pranav Baskaran" class="couple-photo"
+                onerror="this.style.display='none'; document.getElementById('groomPlaceholder').style.display='flex'">
+              <div id="groomPlaceholder" class="couple-photo-placeholder" style="display:none;">
+                <i class="fas fa-user"></i>
+                <span>Pranav's photo</span>
+              </div>
+            </div>
+            <div class="couple-name">Pranav B</div>
+            <p class="couple-parents">
+              Son of Shri Baskaran R &amp; Smt. Gayathri B
+            </p>
+          </div>
+
+          <div class="couple-divider-ampersand">&amp;</div>
+
+          <!-- Bride Card -->
+          <div class="couple-card bride-card">
+            <div class="couple-image-wrapper" id="brideWrapper">
+              <img src="images/bride.jpg" alt="Hemamalini Venkatesan" class="couple-photo"
+                onerror="this.style.display='none'; document.getElementById('bridePlaceholder').style.display='flex'">
+              <div id="bridePlaceholder" class="couple-photo-placeholder" style="display:none;">
+                <i class="fas fa-user"></i>
+                <span>Hemamalini's photo</span>
+              </div>
+            </div>
+            <div class="couple-name">Hemamalini V</div>
+            <p class="couple-parents">
+              Daughter of Shri Venkatesan &amp; Smt. Jayalakshmi Venkatesan
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         COUNTDOWN SECTION
+         ============================================ -->
+    <section class="countdown-section">
+      <div class="container">
+        <h2 class="countdown-heading">We Are Getting Married</h2>
+        <p class="countdown-date">On Sunday, 15th June 2026</p>
+
+        <div class="countdown-timer">
+          <div class="countdown-item">
+            <div class="countdown-value" id="days">00</div>
+            <div class="countdown-label">Days</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-value" id="hours">00</div>
+            <div class="countdown-label">Hours</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-value" id="minutes">00</div>
+            <div class="countdown-label">Minutes</div>
+          </div>
+          <div class="countdown-item">
+            <div class="countdown-value" id="seconds">00</div>
+            <div class="countdown-label">Seconds</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         INVITATION MESSAGE SECTION
+         ============================================ -->
+    <section class="message-section">
+      <div class="container">
+        <div class="message-content">
+          <h3 class="message-title">Dear Family and Friends,</h3>
+          <p class="message-text">
+            We are happy to share the news of our wedding and cordially invite you to grace the occasion.
+            Your blessings and good wishes will make our special day even more meaningful.
+            We would be honored to celebrate this moment together with you!
+          </p>
+          <p class="message-signature">With love and excitement,<br>Pranav &amp; Hemamalini and Family</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         VENUE SECTION
+         ============================================ -->
+    <section class="venue-section" id="venue">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Venue Details</h2>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="venue-container-vertical">
+          <!-- Reception -->
+          <div class="venue-event-detail">
+            <div class="venue-event-type">Reception</div>
+            <div class="venue-event-location">Shree Ganesh Kalyana Mandapam</div>
+            <div class="event-info-item">
+              <i class="fas fa-clock"></i>
+              7:00 PM onwards &mdash; 14th June 2026
+            </div>
+            <p class="venue-event-address">
+              123 MG Road, Jayanagar<br>Bangalore 560041
+            </p>
+            <a href="https://maps.app.goo.gl/wN4D49NJh2ezFxGF8" target="_blank" rel="noopener noreferrer"
+              class="venue-map-link-btn">
+              <i class="fas fa-map-marker-alt"></i> Open Maps
+            </a>
+          </div>
+
+          <div class="venue-divider-simple"></div>
+
+          <!-- Wedding / Muhurtham -->
+          <div class="venue-event-detail">
+            <div class="venue-event-type">Wedding</div>
+            <div class="venue-event-location">Shree Lakshmi Narayan Temple</div>
+            <div class="event-info-item">
+              <i class="fas fa-clock"></i>
+              Muhurtham: 9:30 AM – 11:00 AM
+            </div>
+            <div class="event-info-item">
+              <i class="fas fa-calendar-alt"></i>
+              Sunday, 15th June 2026
+            </div>
+            <p class="venue-event-address">
+              456 Temple Street, Malleswaram<br>Bangalore 560003
+            </p>
+            <a href="https://maps.app.goo.gl/wN4D49NJh2ezFxGF8" target="_blank" rel="noopener noreferrer"
+              class="venue-map-link-btn">
+              <i class="fas fa-map-marker-alt"></i> Open Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         GALLERY SECTION
+         ============================================ -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Happy Moments</h2>
+          <p class="section-subtitle">Little memories, big smiles, and the beautiful journey that led us to say yes to
+            forever.</p>
+          <div class="title-divider"></div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Photos will be added here by user -->
+          <div class="gallery-item gallery-placeholder-item">
+            <div class="gallery-placeholder-box">
+              <i class="fas fa-camera"></i>
+              <p>Your photo here</p>
+            </div>
+          </div>
+          <div class="gallery-item gallery-placeholder-item">
+            <div class="gallery-placeholder-box">
+              <i class="fas fa-camera"></i>
+              <p>Your photo here</p>
+            </div>
+          </div>
+          <div class="gallery-item gallery-placeholder-item">
+            <div class="gallery-placeholder-box">
+              <i class="fas fa-camera"></i>
+              <p>Your photo here</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">&times;</button>
+      <button class="lightbox-prev" id="lightboxPrev">&#8249;</button>
+      <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="Gallery image">
+      </div>
+      <button class="lightbox-next" id="lightboxNext">&#8250;</button>
+    </div>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+      <div class="container">
+        <h3 class="footer-title">Join us as we begin a beautiful journey together.</h3>
+        <p class="footer-subtitle">Save the date and celebrate with us!</p>
+        <div class="footer-names">
+          Pranav <span class="footer-ampersand">&amp;</span> Hemamalini
+        </div>
+        <p class="footer-copyright">© 2026 — Made with <i class="fas fa-heart"></i></p>
+      </div>
+    </footer>
+
+  </div><!-- end main-content -->
+
+  <!-- Music Player -->
+  <div class="music-player">
+    <button class="music-toggle" id="musicToggle" title="Toggle music">
+      <i class="fas fa-music"></i>
+    </button>
+    <audio id="backgroundMusic" loop>
+      <source src="wedding-music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+
+</html>
